@@ -1,6 +1,7 @@
 # 🤖 AGENT-CLI
 
-![AGENT-CLI Banner](assets/banner.png)
+<img width="1915" height="888" alt="Screenshot 2026-05-06 232504" src="https://github.com/user-attachments/assets/eda8085b-1b6b-4e9f-9f9c-41df0aafbfd4" />
+
 
 > **A powerful, tool-equipped conversational agent for your terminal.** Built with Node.js and powered by the cutting-edge Llama models via Groq SDK.
 
